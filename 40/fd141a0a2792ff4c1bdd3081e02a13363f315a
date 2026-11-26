@@ -1,0 +1,14 @@
+content/post/2026/11/26/20261126172353.md
+  h_e2c7967ec6cbec 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "40fd141a0a2792ff4c1bdd3081e02a13363f315a",
+  "prompts": {},
+  "humans": {
+    "h_e2c7967ec6cbec": {
+      "author": "Bruno Luis Goncalves Pedro <brunolgp@inditex.com>"
+    }
+  }
+}
