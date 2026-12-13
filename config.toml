@@ -44,7 +44,8 @@ pygmentUseClasses = true
 cononifyurls = true
 
 [outputs]
-  home = ["HTML", "RSS", "JSON", "Algolia"]
+  home = ["html", "rss", "JSON", "Algolia"]
+  page = ["html", "markdown"]
 
 [outputFormats.Algolia]
   baseName = "algolia"
