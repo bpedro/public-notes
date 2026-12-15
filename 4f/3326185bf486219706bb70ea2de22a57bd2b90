@@ -1,0 +1,16 @@
+content/post/2026/12/15/20261215152111.md
+  h_e2c7967ec6cbec 1-16
+themes/brunopedro-tufte
+  h_e2c7967ec6cbec 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4f3326185bf486219706bb70ea2de22a57bd2b90",
+  "prompts": {},
+  "humans": {
+    "h_e2c7967ec6cbec": {
+      "author": "Bruno Luis Goncalves Pedro <brunolgp@inditex.com>"
+    }
+  }
+}
